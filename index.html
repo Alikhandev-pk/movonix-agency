@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Movonix Solutions | Enterprise Software Agency</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Professional Cyberpunk & Tech Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- GSAP & Typed.js for High-End Motion -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-mark">M</div>
+                <div class="logo-text">MOVONIX <span>SOLUTIONS</span></div>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-item">HOME</a></li>
+                <li><a href="#about" class="nav-item">THE ARCHITECT</a></li>
+                <li><a href="#projects" class="nav-item">PORTFOLIO</a></li>
+                <li><a href="#skills" class="nav-item">CAPABILITIES</a></li>
+                <li><a href="#contact" class="btn btn-main">CONNECT</a></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger">
+                <i class="ri-menu-4-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="glow-orb top-glow"></div>
+        
+        <span class="section-tag">GLOBAL SOFTWARE AGENCY</span>
+        <h1>SCALABLE <br><span>INFRASTRUCTURE.</span></h1>
+        
+        <div class="type-writer"><span id="typed-text"></span></div>
+        
+        <p>Movonix Solutions is a premier software development agency delivering high-performance web applications and enterprise-grade digital architectures for ambitious brands worldwide.</p>
+        
+        <div class="hero-btns">
+            <a href="#projects" class="btn btn-main">View Architecture</a>
+            <a href="#contact" class="btn btn-alt">Initiate Project</a>
+        </div>
+    </section>
+
+    <!-- COMPANY LIVE STATS -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-container reveal">
+                <div class="stat-box">
+                    <h3 class="counter" data-target="50">0</h3><span class="plus">+</span>
+                    <p>PROJECTS DELIVERED</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="counter" data-target="100">0</h3><span class="plus">%</span>
+                    <p>CLIENT SUCCESS</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="counter" data-target="5">0</h3><span class="plus">+</span>
+                    <p>ENTERPRISE SYSTEMS</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="counter" data-target="24">0</h3><span class="plus">/7</span>
+                    <p>TECHNICAL SUPPORT</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION (CEO & PICTURE) -->
+    <section id="about" class="section">
+        <div class="container about-wrapper">
+            <!-- Left Side: CEO Details -->
+            <div class="about-text reveal">
+                <span class="section-tag">CEO & FOUNDER</span>
+                <h2 class="section-title">Ali Khan Dev</h2>
+                <p>As the technical force and founder behind <strong>Movonix Solutions</strong>, my journey into technology is driven by a singular goal: engineering software that scales flawlessly under pressure.</p>
+                <p>My foundation is built on academic integrity. Transitioning from visual branding at <strong>Ali Pixel Studio</strong> to full-stack enterprise architecture, I have dedicated my career to mastering modern tech ecosystems.</p>
+                <p>Operating out of Peshawar, Pakistan, I personally architect comprehensive systems like the <strong>K.MEDICOSE Pharmacy Management System</strong>, demonstrating our agency's capability to deliver global-standard, logic-heavy architectures.</p>
+            </div>
+            
+            <!-- Right Side: Clean Professional Image Container -->
+            <div class="about-image-container reveal">
+                <div class="image-glow-wrapper">
+                    <img src="profile.jpg" alt="Ali Khan Dev - CEO Movonix Solutions" class="ceo-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VISION SECTION -->
+    <section id="vision" class="section">
+        <div class="container">
+            <div class="vision-box reveal">
+                <span class="section-tag" style="background: rgba(0,242,255,0.1); color: var(--primary); border: 1px solid rgba(0,242,255,0.2);">CORE PHILOSOPHY</span>
+                <h2 class="section-title" style="margin-bottom: 25px; font-size: clamp(1.8rem, 4vw, 3.2rem);">Bridging the gap between complex technical challenges and elegant solutions.</h2>
+                <p style="font-size: clamp(0.95rem, 1.8vw, 1.15rem); line-height: 1.9; color: #cbd5e1; max-width: 900px; margin: 0 auto;">
+                    <strong>Movonix Solutions</strong> is engineered to digitize businesses from the ground up. Operating independently, our mission is to automate complex retail ecosystems, deploy high-speed edge portfolios, and deliver uncompromising software quality to a global clientele.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <span class="section-tag">PRODUCTION READY</span>
+                <h2 class="section-title">Enterprise Case Studies</h2>
+                <p style="color: #94a3b8;">Technical architecture deployed for maximum impact.</p>
+            </div>
+
+            <!-- DR. JEHANGIR CLINIC -->
+            <div class="project-card reveal">
+                <div class="project-header">
+                    <i class="ri-hospital-line card-icon"></i>
+                    <h3>DR. JEHANGIR DENTAL CLINIC</h3>
+                </div>
+                <p class="project-desc">
+                    A premium, ultra-responsive web application designed for a top-rated dental clinic. Features a modern Glassmorphism UI, advanced CSS Grid layouts, and a seamless WhatsApp appointment integration system built directly into the frontend.
+                </p>
+                <div class="tech-list" style="margin-bottom: 25px;">
+                    <span class="highlight-tech">JavaScript</span>
+                    <span class="highlight-tech">WhatsApp API</span>
+                    <span class="highlight-tech">CSS Grid</span>
+                    <span class="highlight-tech">UI/UX Design</span>
+                </div>
+            </div>
+            
+            <!-- K-MEDICOSE -->
+            <div class="project-card reveal">
+                <div class="project-header">
+                    <i class="ri-medicine-bottle-line card-icon"></i>
+                    <h3>K.MEDICOSE PHARMACY SYSTEM</h3>
+                </div>
+                <p class="project-desc">
+                    A highly responsive, full-scale pharmacy management ecosystem transitioned to the MERN stack. Engineered to handle large-scale medicine inventories with a MongoDB database, secure API routing, and a dynamic frontend for zero-latency interaction.
+                </p>
+                <div class="tech-list">
+                    <span class="highlight-tech">MongoDB</span>
+                    <span class="highlight-tech">Express.js</span>
+                    <span class="highlight-tech">React</span>
+                    <span class="highlight-tech">Node.js</span>
+                </div>
+            </div>
+
+            <!-- POS & ERP -->
+            <div class="project-card reveal">
+                <div class="project-header">
+                    <i class="ri-store-3-line card-icon"></i>
+                    <h3>RETAIL POS & ERP ARCHITECTURE</h3>
+                </div>
+                <p class="project-desc">
+                    A heavy-duty Point of Sale (POS) and Enterprise Resource Planning software. Utilized Python logic and strict SQL database architecture to execute complex mathematical billing, real-time stock deductions, and secure administrative data management.
+                </p>
+                <div class="tech-list">
+                    <span class="highlight-tech">Python</span>
+                    <span class="highlight-tech">SQL Database</span>
+                    <span class="highlight-tech">ERP Architecture</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPANDED CAPABILITIES SECTION (8 SKILLS) -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <span class="section-tag">AGENCY CAPABILITIES</span>
+                <h2 class="section-title">Technical Expertise</h2>
+            </div>
+            <div class="skill-grid">
+                <!-- 1. MERN -->
+                <div class="skill-card reveal">
+                    <i class="ri-javascript-line"></i>
+                    <h4>MERN Ecosystem</h4>
+                    <p>Building dynamic, highly responsive web applications utilizing modern JavaScript frameworks (MongoDB, Express, React, Node.js).</p>
+                </div>
+                <!-- 2. PYTHON -->
+                <div class="skill-card reveal">
+                    <i class="ri-terminal-window-line"></i>
+                    <h4>Python Backend Logic</h4>
+                    <p>Engineering complex calculations, robust APIs, and structured relational databases for enterprise management software.</p>
+                </div>
+                <!-- 3. FRONTEND -->
+                <div class="skill-card reveal">
+                    <i class="ri-layout-4-line"></i>
+                    <h4>Frontend Architecture</h4>
+                    <p>Creating pixel-perfect, highly responsive interfaces using modern HTML5, advanced CSS3, and DOM manipulation.</p>
+                </div>
+                <!-- 4. HARDWARE -->
+                <div class="skill-card reveal">
+                    <i class="ri-cpu-line"></i>
+                    <h4>Hardware Diagnostics</h4>
+                    <p>Deep understanding of physical infrastructure and server diagnostics, making our local software deployments bulletproof.</p>
+                </div>
+                <!-- 5. UI/UX -->
+                <div class="skill-card reveal">
+                    <i class="ri-paint-brush-line"></i>
+                    <h4>UI/UX Engineering</h4>
+                    <p>Translating brand identities into modern, high-conversion user interfaces utilizing premium design systems and Glassmorphism.</p>
+                </div>
+                <!-- 6. CLOUD / DEVOPS -->
+                <div class="skill-card reveal">
+                    <i class="ri-cloud-windy-line"></i>
+                    <h4>Cloud Deployments</h4>
+                    <p>Deploying highly scalable web applications on global edge networks (like Vercel), ensuring 100% uptime and sub-second speeds.</p>
+                </div>
+                <!-- 7. API INTEGRATION -->
+                <div class="skill-card reveal">
+                    <i class="ri-plug-line"></i>
+                    <h4>API Integrations</h4>
+                    <p>Seamlessly connecting third-party services like WhatsApp APIs, payment gateways, and real-time data streams into existing systems.</p>
+                </div>
+                <!-- 8. DATABASE -->
+                <div class="skill-card reveal">
+                    <i class="ri-database-2-line"></i>
+                    <h4>Database Architecture</h4>
+                    <p>Designing secure, optimized, and normalized SQL and NoSQL database schemas for handling complex retail data at scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <div class="container contact-wrapper">
+            <div class="contact-info reveal">
+                <span class="section-tag">INITIALIZE CONNECTION</span>
+                <h2 class="section-title" style="margin-bottom: 20px;">Deploy Your <br>Vision.</h2>
+                <p style="color: #94a3b8; font-size: 1.1rem; margin-bottom: 40px;">Ready to build a robust web application or need scalable software architecture? Partner with <strong>Movonix Solutions</strong>.</p>
+                
+                <div style="display: flex; flex-direction: column; gap: 25px;">
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <i class="ri-mail-send-line" style="color: var(--primary); font-size: 1.8rem; background: rgba(0,242,255,0.1); padding: 12px; border-radius: 8px; border: 1px solid rgba(0,242,255,0.2);"></i>
+                        <span style="font-size: 1rem; font-weight: 600; letter-spacing: 1px;">alikhandev.agency@gmail.com</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <i class="ri-map-pin-user-line" style="color: var(--primary); font-size: 1.8rem; background: rgba(0,242,255,0.1); padding: 12px; border-radius: 8px; border: 1px solid rgba(0,242,255,0.2);"></i>
+                        <span style="font-size: 1rem; font-weight: 600; letter-spacing: 1px;">Peshawar, Pakistan</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form reveal">
+                <!-- Formspree Integration Added -->
+                <form id="contact-form" action="https://formspree.io/f/mrejeeng" method="POST">
+                    <input type="text" name="name" placeholder="Client / Company Name" required>
+                    <input type="email" name="email" placeholder="Official Email Address" required>
+                    <textarea name="message" rows="6" placeholder="Describe your software requirements..." required></textarea>
+                    <button type="submit" id="submit-btn" class="btn btn-main" style="width: 100%; font-size: 1rem;">Execute Deployment</button>
+                    <p id="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Movonix Solutions. All Rights Reserved.</p>
+            <p style="color: var(--primary);">Engineered by <strong>Ali Khan Dev</strong></p>
+        </div>
+    </footer>
+
+    <!-- MAIN SCRIPT -->
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = hamburger.querySelector('i');
+            if(navLinks.classList.contains('active')){
+                icon.classList.replace('ri-menu-4-line', 'ri-close-line');
+            } else {
+                icon.classList.replace('ri-close-line', 'ri-menu-4-line');
+            }
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-item, .btn').forEach(n => n.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            hamburger.querySelector('i').classList.replace('ri-close-line', 'ri-menu-4-line');
+        }));
+
+        // Typed.js Initialization
+        var typed = new Typed('#typed-text', {
+            strings: [
+                'Enterprise Systems.', 
+                'Scalable Architecture.', 
+                'MERN Stack Solutions.', 
+                'Python Integrations.'
+            ],
+            typeSpeed: 50,
+            backSpeed: 30,
+            backDelay: 2000,
+            loop: true
+        });
+
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.from(".hero h1, .hero p, .hero-btns", { duration: 1.2, y: 30, opacity: 0, stagger: 0.2, ease: "power4.out", delay: 0.2 });
+        
+        gsap.utils.toArray(".reveal").forEach(element => {
+            gsap.from(element, { 
+                scrollTrigger: { trigger: element, start: "top 85%" }, 
+                duration: 1, 
+                y: 40, 
+                opacity: 0, 
+                ease: "power3.out" 
+            });
+        });
+
+        // Stats Counter
+        const counters = document.querySelectorAll('.counter');
+        const runCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / 100;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 20);
+                    } else { counter.innerText = target; }
+                };
+                updateCount();
+            });
+        };
+        ScrollTrigger.create({ trigger: ".stats-container", start: "top 90%", onEnter: runCounters, once: true });
+
+        // Professional AJAX Form Submission for Formspree
+        var form = document.getElementById("contact-form");
+        var statusMsg = document.getElementById("form-status");
+        var submitBtn = document.getElementById("submit-btn");
+
+        if(form) {
+            async function handleSubmit(event) {
+                event.preventDefault();
+                statusMsg.style.display = "block";
+                statusMsg.className = "";
+                // Professional Loading Message
+                submitBtn.innerText = "Sending Request...";
+                
+                var data = new FormData(event.target);
+                fetch(event.target.action, {
+                    method: form.method,
+                    body: data,
+                    headers: { 'Accept': 'application/json' }
+                }).then(response => {
+                    if (response.ok) {
+                        // Professional Success Message
+                        statusMsg.innerHTML = "Message sent successfully! Our team will contact you shortly.";
+                        statusMsg.classList.add("status-success");
+                        form.reset();
+                    } else {
+                        // Professional Error Message
+                        statusMsg.innerHTML = "Oops! Something went wrong. Please try again.";
+                        statusMsg.classList.add("status-error");
+                    }
+                    submitBtn.innerText = "Execute Deployment";
+                }).catch(error => {
+                    statusMsg.innerHTML = "Network error. Please check your connection.";
+                    statusMsg.classList.add("status-error");
+                    submitBtn.innerText = "Execute Deployment";
+                });
+            }
+            form.addEventListener("submit", handleSubmit);
+        }
+    </script>
+</body>
+</html>
